@@ -1,0 +1,48 @@
+.container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+  text-align: center;
+  color: inherit;
+  border: 1px solid #999;
+  box-sizing: border-box;
+}
+
+.rocketImageWrapper {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.rocketImageWrapper img {
+  width: 400px;
+  height: 300px;
+  border: 1px solid #999;
+}
+
+.active {
+  text-align: center;
+  color: green;
+  text-transform: uppercase;
+}
+.inactive {
+  text-align: center;
+  color: indianred;
+  text-transform: uppercase;
+}
+
+a {
+  text-decoration: none;
+}
+
+.backLink {
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 32px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #f1f3f5;
+  border: 1px solid #666;
+}

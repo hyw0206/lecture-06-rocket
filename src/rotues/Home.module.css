@@ -1,0 +1,41 @@
+
+
+.container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.rocket {
+  text-decoration: none;
+  color: black;
+  border: 1px solid #999;
+}
+
+.rocketTitle {
+  text-align: center;
+}
+
+.rocketFlight {
+  text-align: center;
+}
+.rocketImage {
+  width: 400px;
+  height: 300px;
+}
+
+.active {
+  text-align: center;
+  color: green;
+  text-transform: uppercase;
+}
+.inactive {
+  text-align: center;
+  color: indianred;
+  text-transform: uppercase;
+}
